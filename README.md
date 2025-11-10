@@ -1,66 +1,133 @@
-# Entry-Level Data Analyst Skills & Tools — LinkedIn Job Postings (2023)
+# What tools & languages should you learn to land an entry-level Data Analyst role in Europe? 
 
-<img width="914" height="775" alt="Screenshot 2025-08-22 at 12 50 14" src="https://github.com/user-attachments/assets/7a70fe98-05f5-4e63-9561-23937fab157d" />
+<img width="914" height="781" alt="Screenshot 2025-11-10 at 20 42 41" src="https://github.com/user-attachments/assets/fa4e218c-f3a7-4bb8-bc74-ac252bc5aaa8" />
 
-## Project Overview
-This is my first data analyst project! 🎉
+<br></br>
+## Executive summary
+This analysis of 311 entry-level Data Analyst job listings from LinkedIn (Europe) shows the most commonly required skills and the sectors posting the most roles.
 
-The goal of this project is to answer a key question:
+**Top technical recommendations for entry-level candidates:**
 
-> What tools and programming languages should you learn to land an entry-level Data Analyst role? 
+- **SQL** — essential across nearly all sectors.
 
-Using a dataset compiled from LinkedIn EU job postings (2023), I analysed job descriptions for entry-level data analyst positions to identify the most in-demand tools, and programming languages, in order to gain understanding over the real job market requirements for aspiring Data Analysts.
+- **Power BI** — most requested visualization/reporting tool.
 
-### Dataset
-- Source: [Kaggle dataset of LinkedIn job postings](https://www.kaggle.com/datasets/terencicp/eu-entry-level-data-analyst-linkedin-jobs)
-- Focus: Entry-level Data Analyst roles in the EU
-- Relevant column: linkedin_skills — contains the list of skills/tools required for each posting
+- **Python** — recommended for data manipulation/automation (secondary to SQL for entry roles).
 
-### Tools & Libraries Used
-- Pandas
-- Matplotlib
-- Seaborn
+- **Excel and Tableau** — useful supplements depending on role/sector.
 
-## Key Steps
+<br></br>
+**Industry with the most job postings:**
+- Information Technology & Services
 
-**Data Preprocessing**
+<br></br>
 
-- Cleaned and structured job postings data
+## Table of contents
 
-- Extracted individual skills from text fields
+[Data and scope](#data-and-scope)
 
-- Standardised naming for popular tools (e.g., Excel, Power BI, SQL, Python)
+[Key findings](#key-findings)
 
-**Exploratory Data Analysis (EDA)**
+[Insights by sector](#insights-by-sector)
 
-- Counted frequency of different tools and languages
+[Recommendations for learners](#recommendations-for-learners)
 
-- Compared skill demand across different job sectors
+[How to run the analysis](#how-to-run-the-analysis)
 
-- Visualised relationships using grouped bar charts and heatmaps
+[Limitations and next steps](#limitations-and-next-steps)
 
-**Visualisation**
+<br></br>
+## Data and scope
 
-Examples of questions answered with charts:
+Source: Public LinkedIn job postings published on [Kaggle](terencicp/eu-entry-level-data-analyst-linkedin-jobs.)
 
-- Which tools are most popular across all postings?
+Sample size: 311 job postings (Europe).
 
-- How do required skills vary by industry sector?
+Method: Web-scraped job descriptions; extracted tool/skill mentions (field: skills) and classified job sector. Derived counts and cross-tabulations to identify sector demand and tool-sector correlations.
 
-- Are there clear trends in programming language demand?
+<br></br>
+## Key findings
 
-**Example Visuals**
+ 
+**Most in-demand tools**
+1. SQL
 
-- Grouped Bar Chart: Skill demand across sectors
+2. Power BI
 
-- Heatmap: Patterns of tool popularity by industry
+3. Excel
 
+4. Tableau
 
-## How to Use
+5. Python
 
-- Clone the repository
+6. R
 
-- Open Jupyter Notebook
+<img width="700" alt="Screenshot 2025-11-10 at 22 09 36" src="https://github.com/user-attachments/assets/4ae30794-67d4-4595-99cf-c419d95dc7fd" />
 
-- Run the analysis notebook step by step.
+<br></br>
 
+**Top sectors by number of postings**
+
+1. Information Technology & Services
+
+2. Staffing & Recruiting
+
+3. Computer Software
+
+4. Financial Services
+
+5. Human Resources
+
+6. Banking
+
+7. Management Consulting
+
+<img width="700" alt="Screenshot 2025-11-10 at 22 03 53" src="https://github.com/user-attachments/assets/c57ae476-9897-46ae-a56f-fdda1e89b92e" />
+
+<br></br>
+**Sector-tool highlights:**
+
+- IT & Computer Software show strongest demand for programming / visualization (SQL, Power BI, Python).
+
+- Banking, Financial Services, HR and Consulting show relatively lower demand for modern visualization tools and programming languages (roles skew more toward Excel / domain knowledge).
+
+- SQL is the most consistently required skill across all sectors.
+
+<br></br>
+## Insights by sector
+
+<img width="914" height="781" alt="Screenshot 2025-11-10 at 20 42 41" src="https://github.com/user-attachments/assets/aca5beae-59c9-4825-91e0-196741f630d3" />
+
+<br></br>
+Interpretation: the heatmap reveals clusters where visualization tools (Power BI, Tableau) and programming (Python) co-occur in IT & Software roles while other sectors rely more on Excel/SQL.
+
+<br></br>
+## Recommendations for learners
+
+1. Immediate priority (learn these first): SQL, Power BI, Excel.
+
+2. Secondary priority (valuable to stand out): Python (pandas, basic scripting), Tableau.
+
+3. Role selection guidance: If targeting Banking/Finance or HR consultancies, emphasise Excel + domain knowledge. If targeting IT/Software, prioritise SQL + Power BI + Python.
+   
+
+<br></br>
+## How to run the analysis
+
+1. Clone repository.
+
+2. Open the Jupyter Notebook.
+
+3. Run cells sequentially.
+
+<br></br>
+## Limitations and next steps
+
+**Limitations:** small sample size (311), single platform (LinkedIn), no temporal filtering (posting dates), potential scraping bias in skills extraction.
+
+**Next steps:** add posting date filters and expand sources (Glassdoor, Indeed).
+
+<br></br>
+## Contact / license
+
+Author: Jenny Core-Holt | GitHub: @jennycoreholt
